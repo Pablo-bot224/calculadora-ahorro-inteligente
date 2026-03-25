@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de Interés Compuesto - Gana Dinero Ahorrando</title>
+    <style>
+        body { font-family: sans-serif; background: #f4f4f9; padding: 20px; }
+        .container { max-width: 500px; background: white; padding: 30px; border-radius: 10px; margin: auto; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        input { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; }
+        button { width: 100%; padding: 10px; background: #28a745; color: white; border: none; cursor: pointer; font-size: 16px; }
+        .result { margin-top: 20px; font-weight: bold; font-size: 1.2em; color: #333; }
+        .ads-space { background: #eee; height: 100px; margin: 20px 0; display: flex; align-items: center; justify-content: center; color: #999; border: 1px dashed #ccc; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>💰 Calculadora de Ahorro</h2>
+    <p>Mira cuánto dinero tendrás en el futuro:</p>
+    
+    <div class="ads-space">Anuncio de Google aquí</div>
+
+    <label>Inversión Inicial ($):</label>
+    <input type="number" id="capital" placeholder="Ej: 1000">
+    
+    <label>Aportación Mensual ($):</label>
+    <input type="number" id="mensual" placeholder="Ej: 100">
+
+    <label>Años de espera:</label>
+    <input type="number" id="years" placeholder="Ej: 10">
+
+    <button onclick="calcular()">¡Calcular mi Futuro!</button>
+
+    <div class="result" id="resultado"></div>
+
+    <div class="ads-space">Anuncio de Google aquí</div>
+</div>
+
+<script>
+function calcular() {
+    let c = parseFloat(document.getElementById('capital').value);
+    let m = parseFloat(document.getElementById('mensual').value);
+    let y = parseFloat(document.getElementById('years').value);
+    let total = c + (m * 12 * y); // Cálculo simple para el ejemplo
+    document.getElementById('resultado').innerHTML = "En " + y + " años tendrás aproximadamente: $" + total.toLocaleString();
+}
+</script>
+
+</body>
+</html>
